@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+._*
+.AppleDouble
+
+# Редакторы и IDE
+.idea/
+.vscode/
+*.swp
+*~
+
+# Node.js (тест использует Node, но зависимостей пока нет)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Переменные окружения и локальные настройки
+.env
+.env.*
+*.local
+.claude/settings.local.json
+
+# Артефакты упаковки расширения.
+# Файл .pem — приватный ключ Chrome для подписи, коммитить нельзя.
+*.pem
+*.crx
+*.zip
+
+# Логи
+*.log

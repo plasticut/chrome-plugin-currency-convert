@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Конвертер валют</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo" aria-hidden="true">
+      <span class="logo-coin logo-coin--yen">¥</span>
+      <span class="logo-coin logo-coin--rub">₽</span>
+    </div>
+    <div class="titles">
+      <h1>Конвертер валют</h1>
+      <p>CNY → ₽ · курс ЦБ РФ</p>
+    </div>
+  </header>
+
+  <section class="rate-card">
+    <div class="rate-top">
+      <span class="rate-label">1 CNY</span>
+      <button id="refresh" class="refresh" type="button" title="Обновить курс" aria-label="Обновить курс">
+        <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true">
+          <path d="M16.3 8.2A6.5 6.5 0 0 0 4.4 5.6L3 7M3 7V3.6M3 7h3.4M3.7 11.8a6.5 6.5 0 0 0 11.9 2.6L17 13m0 0v3.4M17 13h-3.4"
+                fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </div>
+    <div class="rate-value" id="rate-value">— ₽</div>
+    <div class="rate-meta" id="rate-meta">Загрузка курса…</div>
+  </section>
+
+  <section class="settings">
+    <label class="row">
+      <span class="row-text">
+        <span class="row-title">Конвертация на страницах</span>
+        <span class="row-hint">Показывать рубли рядом с ценой</span>
+      </span>
+      <span class="switch">
+        <input type="checkbox" id="enabled">
+        <span class="slider" aria-hidden="true"></span>
+      </span>
+    </label>
+
+    <label class="row">
+      <span class="row-text">
+        <span class="row-title">Все валюты</span>
+        <span class="row-hint">Не только юани: $, €, £ и другие</span>
+      </span>
+      <span class="switch">
+        <input type="checkbox" id="all-currencies">
+        <span class="slider" aria-hidden="true"></span>
+      </span>
+    </label>
+  </section>
+
+  <footer class="footer">
+    <span class="source">
+      Курс: <a href="https://www.cbr.ru/currency_base/daily/" target="_blank" rel="noopener">ЦБ РФ</a>
+    </span>
+    <span id="status" class="status" role="status"></span>
+  </footer>
+
+  <script src="shared.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

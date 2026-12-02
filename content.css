@@ -1,0 +1,35 @@
+.ccx-rub-badge {
+  all: initial;
+  display: inline-block;
+  margin-left: 0.45em;
+  padding: 0.08em 0.5em;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(127, 127, 127, 0.16);
+  color: inherit;
+  font-family: inherit;
+  font-size: 0.82em;
+  font-style: normal;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0;
+  line-height: 1.35;
+  text-align: center;
+  text-decoration: none;
+  text-transform: none;
+  text-indent: 0;
+  white-space: nowrap;
+  vertical-align: baseline;
+  cursor: help;
+  user-select: none;
+  -webkit-user-select: none;
+  box-sizing: border-box;
+  opacity: 0.92;
+  box-shadow: none;
+  outline: none;
+}
+
+.ccx-rub-badge:hover {
+  background: rgba(127, 127, 127, 0.26);
+  opacity: 1;
+}
